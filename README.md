@@ -72,9 +72,13 @@ The main run takes roughly 4 hours on 12 cores (about 300 s per case × 552 case
 
 ## Raw simulation output
 
-The 4.9 GB simulation time-series archive is not in this repository and will be deposited separately. Wind fields, compiled engine binaries, and individual run logs are not included here.
+The raw output of all 552 main and 34 pilot runs (TurbSim wind fields, physical time series, per-case logs and completion records) is a single 5.36 GB archive, `openfast-stability-alarms-raw-v1.tar.gz`, hosted on Google Drive:
 
-DOI: to be added
+https://drive.google.com/file/d/11Ds3tMATMKLZhnaJ0g9LR4FR3epAC_gz/view?usp=sharing
+
+SHA-256: `a81fb6a674edf53c74ba8157ab0d2f9e9ea8d8b563136a05314d8b4037534169`
+
+It is licensed under CC BY 4.0, like the other data in this repository. Compiled engine binaries are not included.
 
 ## Citation and licenses
 
