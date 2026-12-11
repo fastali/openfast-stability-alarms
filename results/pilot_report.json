@@ -1,0 +1,734 @@
+{
+  "conditions": [
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.45,
+        "absolute_side_1p_complex": [
+          -2.379663236366774e-09,
+          -3.030333477579944e-10
+        ],
+        "absolute_side_1p_m_s2_peak": 2.398880223847995e-09,
+        "absolute_side_1p_peak_hz": 0.16666666666666666,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.14942732386522822,
+        "expected_3p_hz": 0.44828197159568467,
+        "rpm_mean": 8.965639431913694,
+        "specific_side_1p_m_s2_peak": 3.0707628410550305e-09
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.45,
+        "absolute_side_1p_complex": [
+          -0.00012073716891427854,
+          -0.003165179531009713
+        ],
+        "absolute_side_1p_m_s2_peak": 0.0031674814802111003,
+        "absolute_side_1p_peak_hz": 0.15,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.1494280847509702,
+        "expected_3p_hz": 0.4482842542529106,
+        "rpm_mean": 8.965685085058212,
+        "specific_side_1p_m_s2_peak": 0.0038709759140887834
+      },
+      "id": "pilot_v8_steady_984217",
+      "regime": "steady",
+      "ri": null,
+      "speed": 8
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.4083333333333333,
+        "absolute_side_1p_complex": [
+          2.8943065080777536e-05,
+          -3.184140730142385e-05
+        ],
+        "absolute_side_1p_m_s2_peak": 4.302994579598366e-05,
+        "absolute_side_1p_peak_hz": 0.15833333333333333,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.14837620911134614,
+        "expected_3p_hz": 0.44512862733403835,
+        "rpm_mean": 8.902572546680767,
+        "specific_side_1p_m_s2_peak": 5.247765562780516e-05
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.4083333333333333,
+        "absolute_side_1p_complex": [
+          -6.24351641355918e-05,
+          -0.0031632024968655274
+        ],
+        "absolute_side_1p_m_s2_peak": 0.0031638186082481,
+        "absolute_side_1p_peak_hz": 0.15,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.14837697904838454,
+        "expected_3p_hz": 0.4451309371451536,
+        "rpm_mean": 8.902618742903073,
+        "specific_side_1p_m_s2_peak": 0.0038695501640677475
+      },
+      "hub_mean": 7.999150311869735,
+      "hub_ti": 0.07347618488626556,
+      "id": "pilot_v8_natural_u_984217",
+      "regime": "natural_u",
+      "ri": -0.05,
+      "shear_exp": 0.14305009929567766,
+      "speed": 8,
+      "u_psd_0p05_to_0p5": 0.05890801291813588,
+      "ustar": null,
+      "veer_deg": 0.021839521654395778,
+      "wind_payload_sha256": "c25f248c93010045d10d441ca1b3f27b479d1b2e97e3820161156d13d5008879",
+      "wind_sha256": "ebf97e9f2734b3ca7353c12ff2102f8c4c99f558904acb255cadb46e7576d893"
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.44166666666666665,
+        "absolute_side_1p_complex": [
+          4.405621364930887e-05,
+          -3.644898755492903e-07
+        ],
+        "absolute_side_1p_m_s2_peak": 4.405772138891124e-05,
+        "absolute_side_1p_peak_hz": 0.15,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.14841016291711065,
+        "expected_3p_hz": 0.445230488751332,
+        "rpm_mean": 8.904609775026639,
+        "specific_side_1p_m_s2_peak": 5.373931363405816e-05
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.44166666666666665,
+        "absolute_side_1p_complex": [
+          -4.4765385536623496e-05,
+          -0.0031849720958332575
+        ],
+        "absolute_side_1p_m_s2_peak": 0.0031852866732805596,
+        "absolute_side_1p_peak_hz": 0.15,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.14841056309872203,
+        "expected_3p_hz": 0.4452316892961661,
+        "rpm_mean": 8.904633785923322,
+        "specific_side_1p_m_s2_peak": 0.003889656257640596
+      },
+      "hub_mean": 7.9984000050150845,
+      "hub_ti": 0.09485906644212722,
+      "id": "pilot_v8_natural_n_984217",
+      "regime": "natural_n",
+      "ri": 0.0,
+      "shear_exp": 0.14308911499620253,
+      "speed": 8,
+      "u_psd_0p05_to_0p5": 0.0677029459494638,
+      "ustar": null,
+      "veer_deg": 0.024236791118398937,
+      "wind_payload_sha256": "7afeba95d2dd3009619e0e9f9d7ee3ce7e620427df34d3c09751a69c4c579edb",
+      "wind_sha256": "cffec69d95b971f110ddda310bbb772beca5149d81faa6bcabd569213c86cf17"
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.43333333333333335,
+        "absolute_side_1p_complex": [
+          5.733970699381148e-05,
+          -3.494641032886026e-05
+        ],
+        "absolute_side_1p_m_s2_peak": 6.714978475772818e-05,
+        "absolute_side_1p_peak_hz": 0.15833333333333333,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.14857486734920078,
+        "expected_3p_hz": 0.44572460204760234,
+        "rpm_mean": 8.914492040952046,
+        "specific_side_1p_m_s2_peak": 8.199929797607086e-05
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.43333333333333335,
+        "absolute_side_1p_complex": [
+          -2.7353880877913872e-05,
+          -0.0032541406356529864
+        ],
+        "absolute_side_1p_m_s2_peak": 0.003254255600196012,
+        "absolute_side_1p_peak_hz": 0.15,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.14857527854310143,
+        "expected_3p_hz": 0.44572583562930423,
+        "rpm_mean": 8.914516712586085,
+        "specific_side_1p_m_s2_peak": 0.003970474300020452
+      },
+      "hub_mean": 7.998661382238118,
+      "hub_ti": 0.10488319216107228,
+      "id": "pilot_v8_natural_s_984217",
+      "regime": "natural_s",
+      "ri": 0.05,
+      "shear_exp": 0.14307144464965565,
+      "speed": 8,
+      "u_psd_0p05_to_0p5": 0.09295511353858146,
+      "ustar": null,
+      "veer_deg": 0.026278177737523785,
+      "wind_payload_sha256": "c17e9ef4cf206a5e4e7c2d7474a79411ae96493eb2ded6d6c5b19a21541609f2",
+      "wind_sha256": "27049876badf58ac773f1ad481479241adba78ce392d7f416aec36cd9a8e804b"
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.4,
+        "absolute_side_1p_complex": [
+          9.328510538786262e-05,
+          3.857533470046634e-06
+        ],
+        "absolute_side_1p_m_s2_peak": 9.336482984345426e-05,
+        "absolute_side_1p_peak_hz": 0.16666666666666666,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.1491030001256201,
+        "expected_3p_hz": 0.44730900037686033,
+        "rpm_mean": 8.946180007537206,
+        "specific_side_1p_m_s2_peak": 0.0001112405689115376
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.4,
+        "absolute_side_1p_complex": [
+          7.746097698223733e-06,
+          -0.0034106229034548486
+        ],
+        "absolute_side_1p_m_s2_peak": 0.0034106316997882273,
+        "absolute_side_1p_peak_hz": 0.15,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.14910286491910615,
+        "expected_3p_hz": 0.44730859475731843,
+        "rpm_mean": 8.94617189514637,
+        "specific_side_1p_m_s2_peak": 0.004139941232076615
+      },
+      "hub_mean": 7.999664033484823,
+      "hub_ti": 0.17275230407572975,
+      "id": "pilot_v8_iec_n_984217",
+      "regime": "iec_n",
+      "ri": 0.0,
+      "shear_exp": 0.20043111676871597,
+      "speed": 8,
+      "u_psd_0p05_to_0p5": 0.30898636000926855,
+      "ustar": null,
+      "veer_deg": 0.05774589859210773,
+      "wind_payload_sha256": "9b125bbc7b24a10eca48aaf7ec60bdc513f9c0de633c246da7322230b13dd97d",
+      "wind_sha256": "0b6735e3be38b32d08240ff03e0649d0ef2fac2e2927e0329648c7f3a8af76e6"
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.43333333333333335,
+        "absolute_side_1p_complex": [
+          5.249513699218049e-05,
+          -9.057106330780013e-05
+        ],
+        "absolute_side_1p_m_s2_peak": 0.00010468455911228425,
+        "absolute_side_1p_peak_hz": 0.15833333333333333,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.14826714013020195,
+        "expected_3p_hz": 0.4448014203906059,
+        "rpm_mean": 8.896028407812118,
+        "specific_side_1p_m_s2_peak": 0.00012883209277437976
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.43333333333333335,
+        "absolute_side_1p_complex": [
+          -3.659812035488523e-05,
+          -0.0032565761736973067
+        ],
+        "absolute_side_1p_m_s2_peak": 0.0032567818160734226,
+        "absolute_side_1p_peak_hz": 0.15,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.14826755696601338,
+        "expected_3p_hz": 0.4448026708980401,
+        "rpm_mean": 8.896053417960802,
+        "specific_side_1p_m_s2_peak": 0.003979911270802046
+      },
+      "hub_mean": 7.998679219106271,
+      "hub_ti": 0.11000860576504767,
+      "id": "pilot_v8_matched_u_984217",
+      "regime": "matched_u",
+      "ri": -0.05,
+      "shear_exp": 0.20009254520473602,
+      "speed": 8,
+      "u_psd_0p05_to_0p5": 0.1310185645557303,
+      "ustar": 0.607892516623055,
+      "veer_deg": 0.033553086787534034,
+      "wind_payload_sha256": "bdd3d2ae43beb2b2f8b60be75cdcf9e3dff30a82fdd53333d85a50ef0705f29b",
+      "wind_sha256": "e09c28595ab1a1b3caa32ee9130b6cdc1c444ed044e6103284df90fb7f894e7f"
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.44166666666666665,
+        "absolute_side_1p_complex": [
+          5.2357296520836104e-05,
+          -9.19592923676557e-07
+        ],
+        "absolute_side_1p_m_s2_peak": 5.2365371669797516e-05,
+        "absolute_side_1p_peak_hz": 0.15,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.1483006150994036,
+        "expected_3p_hz": 0.44490184529821075,
+        "rpm_mean": 8.898036905964215,
+        "specific_side_1p_m_s2_peak": 6.376019012178058e-05
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.44166666666666665,
+        "absolute_side_1p_complex": [
+          -3.1314992573486095e-05,
+          -0.0031955822502556146
+        ],
+        "absolute_side_1p_m_s2_peak": 0.0031957356816402407,
+        "absolute_side_1p_peak_hz": 0.15,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.14830106794900366,
+        "expected_3p_hz": 0.444903203847011,
+        "rpm_mean": 8.89806407694022,
+        "specific_side_1p_m_s2_peak": 0.003900530518853488
+      },
+      "hub_mean": 7.9980839082970725,
+      "hub_ti": 0.1100079948129625,
+      "id": "pilot_v8_matched_n_984217",
+      "regime": "matched_n",
+      "ri": 0.0,
+      "shear_exp": 0.2001237488512797,
+      "speed": 8,
+      "u_psd_0p05_to_0p5": 0.09013605799562603,
+      "ustar": 0.4612287708880907,
+      "veer_deg": 0.02882847314174854,
+      "wind_payload_sha256": "fd7024fcfba8e6e723702ffeffe9c9f2d445aa1f36fb5cf06cab279383f43c0a",
+      "wind_sha256": "81a9c1db700e1ea39eda5fa14499b4fdc241fa1fecfe798dcd64ff0f656fab0e"
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.43333333333333335,
+        "absolute_side_1p_complex": [
+          4.9606237588527546e-05,
+          -1.21361350971403e-05
+        ],
+        "absolute_side_1p_m_s2_peak": 5.106921364957056e-05,
+        "absolute_side_1p_peak_hz": 0.15833333333333333,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.14845277893675698,
+        "expected_3p_hz": 0.4453583368102709,
+        "rpm_mean": 8.907166736205419,
+        "specific_side_1p_m_s2_peak": 6.228830866959251e-05
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.43333333333333335,
+        "absolute_side_1p_complex": [
+          -3.390652888401716e-05,
+          -0.0032234101631244926
+        ],
+        "absolute_side_1p_m_s2_peak": 0.003223588486831908,
+        "absolute_side_1p_peak_hz": 0.15,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.1484524043586519,
+        "expected_3p_hz": 0.4453572130759557,
+        "rpm_mean": 8.907144261519115,
+        "specific_side_1p_m_s2_peak": 0.0039339006175031785
+      },
+      "hub_mean": 7.998529948380224,
+      "hub_ti": 0.110004299530093,
+      "id": "pilot_v8_matched_s_984217",
+      "regime": "matched_s",
+      "ri": 0.05,
+      "shear_exp": 0.2000924352446319,
+      "speed": 8,
+      "u_psd_0p05_to_0p5": 0.10135745310571304,
+      "ustar": 0.4007219796479681,
+      "veer_deg": 0.028221512632237142,
+      "wind_payload_sha256": "388948f00d279a5145d48cfe9059463d9c7eb02cb41ead00fb8fe637e331661c",
+      "wind_sha256": "a621a70db711d5a437a2e240cba70c751c2b8b2e17c21d2786c211b28285ab52"
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.6083333333333333,
+        "absolute_side_1p_complex": [
+          2.4332473738392433e-08,
+          -4.739454890775276e-08
+        ],
+        "absolute_side_1p_m_s2_peak": 5.3275815755358694e-08,
+        "absolute_side_1p_peak_hz": 0.225,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.20166670620573893,
+        "expected_3p_hz": 0.6050001186172167,
+        "rpm_mean": 12.100002372344335,
+        "specific_side_1p_m_s2_peak": 5.459284483597472e-08
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.6083333333333333,
+        "absolute_side_1p_complex": [
+          4.857339419918207e-05,
+          -0.013748040705429216
+        ],
+        "absolute_side_1p_m_s2_peak": 0.0137481265128294,
+        "absolute_side_1p_peak_hz": 0.2,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.20166671956976254,
+        "expected_3p_hz": 0.6050001587092877,
+        "rpm_mean": 12.100003174185753,
+        "specific_side_1p_m_s2_peak": 0.015421683424368626
+      },
+      "id": "pilot_v14_steady_984217",
+      "regime": "steady",
+      "ri": null,
+      "speed": 14
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.5916666666666667,
+        "absolute_side_1p_complex": [
+          -4.7641670569795716e-06,
+          -1.814588645109581e-05
+        ],
+        "absolute_side_1p_m_s2_peak": 1.8760876387921537e-05,
+        "absolute_side_1p_peak_hz": 0.225,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.20166946577827136,
+        "expected_3p_hz": 0.605008397334814,
+        "rpm_mean": 12.100167946696281,
+        "specific_side_1p_m_s2_peak": 2.0201467885503906e-05
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.5916666666666667,
+        "absolute_side_1p_complex": [
+          3.7219946343369727e-05,
+          -0.013853170084987593
+        ],
+        "absolute_side_1p_m_s2_peak": 0.01385322008516435,
+        "absolute_side_1p_peak_hz": 0.2,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.20166944710082477,
+        "expected_3p_hz": 0.6050083413024743,
+        "rpm_mean": 12.100166826049486,
+        "specific_side_1p_m_s2_peak": 0.015533974891173237
+      },
+      "hub_mean": 13.9863498230866,
+      "hub_ti": 0.07480149301985338,
+      "id": "pilot_v14_natural_u_984217",
+      "regime": "natural_u",
+      "ri": -0.05,
+      "shear_exp": 0.14383142435224963,
+      "speed": 14,
+      "u_psd_0p05_to_0p5": 0.2458797482579705,
+      "ustar": null,
+      "veer_deg": 0.12250218955037505,
+      "wind_payload_sha256": "c61712d836b6e338b64fa6dd47d9c9a624df11c1401bc454697af4f4ece149be",
+      "wind_sha256": "f5310c6c0e05c35c397343bfb22e1a07fa46a182fea0abfa5b05084f43695ca7"
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.6083333333333333,
+        "absolute_side_1p_complex": [
+          8.342591772236129e-05,
+          -0.0001670006566926254
+        ],
+        "absolute_side_1p_m_s2_peak": 0.00018667914474730787,
+        "absolute_side_1p_peak_hz": 0.225,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.20167271624008815,
+        "expected_3p_hz": 0.6050181487202645,
+        "rpm_mean": 12.10036297440529,
+        "specific_side_1p_m_s2_peak": 0.00021539233306865196
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.6083333333333333,
+        "absolute_side_1p_complex": [
+          0.00011829423969239948,
+          -0.014035180108791019
+        ],
+        "absolute_side_1p_m_s2_peak": 0.014035678616060839,
+        "absolute_side_1p_peak_hz": 0.2,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.2016726961480247,
+        "expected_3p_hz": 0.605018088444074,
+        "rpm_mean": 12.10036176888148,
+        "specific_side_1p_m_s2_peak": 0.01574301355329258
+      },
+      "hub_mean": 13.980042068858115,
+      "hub_ti": 0.10075792217248083,
+      "id": "pilot_v14_natural_n_984217",
+      "regime": "natural_n",
+      "ri": 0.0,
+      "shear_exp": 0.1441481202153537,
+      "speed": 14,
+      "u_psd_0p05_to_0p5": 0.29966794118043466,
+      "ustar": null,
+      "veer_deg": 0.14675772310757462,
+      "wind_payload_sha256": "113bd2fa94d22fe69ae426ee75b7d474754f33fca63f6afab27e102c08bdfdbd",
+      "wind_sha256": "cf65d82f7b37e681a1682082b0220314d3d9c04131f60101c2b945496261fef6"
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.6166666666666667,
+        "absolute_side_1p_complex": [
+          8.682452561248634e-05,
+          -0.00019802148577277307
+        ],
+        "absolute_side_1p_m_s2_peak": 0.00021621981194027958,
+        "absolute_side_1p_peak_hz": 0.225,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.20166791714231175,
+        "expected_3p_hz": 0.6050037514269352,
+        "rpm_mean": 12.100075028538704,
+        "specific_side_1p_m_s2_peak": 0.00024843398696710434
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.6166666666666667,
+        "absolute_side_1p_complex": [
+          0.00010360091971471576,
+          -0.014095393259946387
+        ],
+        "absolute_side_1p_m_s2_peak": 0.014095773987373229,
+        "absolute_side_1p_peak_hz": 0.2,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.2016679064055284,
+        "expected_3p_hz": 0.6050037192165851,
+        "rpm_mean": 12.100074384331704,
+        "specific_side_1p_m_s2_peak": 0.015809216547460668
+      },
+      "hub_mean": 13.981641528040083,
+      "hub_ti": 0.11095728500636456,
+      "id": "pilot_v14_natural_s_984217",
+      "regime": "natural_s",
+      "ri": 0.05,
+      "shear_exp": 0.1441648312385349,
+      "speed": 14,
+      "u_psd_0p05_to_0p5": 0.41034837944956454,
+      "ustar": null,
+      "veer_deg": 0.1519693595118657,
+      "wind_payload_sha256": "9a6ccb4907763ab99e612b6cc5bc81553ac139bea0c8b2cff3e10f737fc24e94",
+      "wind_sha256": "727858c4e10368f99cc74363b886207047379697b795bb381a402731d31e8b27"
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.6083333333333333,
+        "absolute_side_1p_complex": [
+          -0.00010222461421120395,
+          0.00024286274234050804
+        ],
+        "absolute_side_1p_m_s2_peak": 0.0002634998735631224,
+        "absolute_side_1p_peak_hz": 0.225,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.20145871502889529,
+        "expected_3p_hz": 0.6043761450866858,
+        "rpm_mean": 12.087522901733717,
+        "specific_side_1p_m_s2_peak": 0.0002997760550506754
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.6083333333333333,
+        "absolute_side_1p_complex": [
+          -8.608583455567228e-05,
+          -0.013680839467441006
+        ],
+        "absolute_side_1p_m_s2_peak": 0.013681110309649675,
+        "absolute_side_1p_peak_hz": 0.2,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.20145981023642753,
+        "expected_3p_hz": 0.6043794307092826,
+        "rpm_mean": 12.087588614185652,
+        "specific_side_1p_m_s2_peak": 0.015322296555703848
+      },
+      "hub_mean": 13.973887117106445,
+      "hub_ti": 0.14211998009836696,
+      "id": "pilot_v14_iec_n_984217",
+      "regime": "iec_n",
+      "ri": 0.0,
+      "shear_exp": 0.20203879887183473,
+      "speed": 14,
+      "u_psd_0p05_to_0p5": 0.7683192222552284,
+      "ustar": null,
+      "veer_deg": 0.17402145123296625,
+      "wind_payload_sha256": "5f44c64d9198e0edfe164c7e8ea54a3e645a1249068eeb9d6e50b4d8f60a1851",
+      "wind_sha256": "24755efdaa7355d17908aecbd97bcc6027787af32efbffe06282d9e37bf39697"
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.5916666666666667,
+        "absolute_side_1p_complex": [
+          8.980705502843338e-05,
+          -0.00017568600049426837
+        ],
+        "absolute_side_1p_m_s2_peak": 0.00019730909229569765,
+        "absolute_side_1p_peak_hz": 0.225,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.20166918420129354,
+        "expected_3p_hz": 0.6050075526038806,
+        "rpm_mean": 12.100151052077612,
+        "specific_side_1p_m_s2_peak": 0.00022684375153928665
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.5916666666666667,
+        "absolute_side_1p_complex": [
+          0.0001131811221379253,
+          -0.014092694886290282
+        ],
+        "absolute_side_1p_m_s2_peak": 0.014093149368557784,
+        "absolute_side_1p_peak_hz": 0.2,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.20166892541050913,
+        "expected_3p_hz": 0.6050067762315273,
+        "rpm_mean": 12.100135524630547,
+        "specific_side_1p_m_s2_peak": 0.01580423348011546
+      },
+      "hub_mean": 13.97946398411941,
+      "hub_ti": 0.11011221757454791,
+      "id": "pilot_v14_matched_u_984217",
+      "regime": "matched_u",
+      "ri": -0.05,
+      "shear_exp": 0.20134338951066558,
+      "speed": 14,
+      "u_psd_0p05_to_0p5": 0.5289002698047973,
+      "ustar": 1.046172756011713,
+      "veer_deg": 0.1840954252019029,
+      "wind_payload_sha256": "16af860605e1a59a33e39dc8fb7e8411c27e5d297666be3dab50f0b3f5a30f46",
+      "wind_sha256": "29453b6966e9529d67017c422ce3278952af73e7baa7a7798aef283ec6306319"
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.6083333333333333,
+        "absolute_side_1p_complex": [
+          0.00011910941878099448,
+          -0.0001277869758024753
+        ],
+        "absolute_side_1p_m_s2_peak": 0.00017468991049024188,
+        "absolute_side_1p_peak_hz": 0.225,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.2016587777250343,
+        "expected_3p_hz": 0.6049763331751029,
+        "rpm_mean": 12.099526663502058,
+        "specific_side_1p_m_s2_peak": 0.00019929407894098074
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.6083333333333333,
+        "absolute_side_1p_complex": [
+          0.00014483096064784248,
+          -0.014027846056447371
+        ],
+        "absolute_side_1p_m_s2_peak": 0.014028593692546243,
+        "absolute_side_1p_peak_hz": 0.2,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.2016592268473572,
+        "expected_3p_hz": 0.6049776805420717,
+        "rpm_mean": 12.099553610841433,
+        "specific_side_1p_m_s2_peak": 0.01572965984218261
+      },
+      "hub_mean": 13.977614251152925,
+      "hub_ti": 0.11010222445771586,
+      "id": "pilot_v14_matched_n_984217",
+      "regime": "matched_n",
+      "ri": 0.0,
+      "shear_exp": 0.2013696888332524,
+      "speed": 14,
+      "u_psd_0p05_to_0p5": 0.35519144820051324,
+      "ustar": 0.7615825449095616,
+      "veer_deg": 0.16348438406432042,
+      "wind_payload_sha256": "09089781a3cdd39aa9a199492b1711c94bfe2ee3c64421e18d31f62bbed935a5",
+      "wind_sha256": "12f5aa2505c4aa6885593eec98e641eaf2ddbf9668b6ed0b2c9b2dbfbe4bc610"
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.6166666666666667,
+        "absolute_side_1p_complex": [
+          8.497023303762021e-05,
+          -0.00020668395440673977
+        ],
+        "absolute_side_1p_m_s2_peak": 0.0002234685604546527,
+        "absolute_side_1p_peak_hz": 0.225,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.20166953389048578,
+        "expected_3p_hz": 0.6050086016714573,
+        "rpm_mean": 12.100172033429146,
+        "specific_side_1p_m_s2_peak": 0.00025599802162773423
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.6166666666666667,
+        "absolute_side_1p_complex": [
+          0.00012049266577442291,
+          -0.014090945755172972
+        ],
+        "absolute_side_1p_m_s2_peak": 0.0140914609163753,
+        "absolute_side_1p_peak_hz": 0.2,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.20166932566894424,
+        "expected_3p_hz": 0.6050079770068327,
+        "rpm_mean": 12.100159540136655,
+        "specific_side_1p_m_s2_peak": 0.01580514383160604
+      },
+      "hub_mean": 13.981206000826985,
+      "hub_ti": 0.11007661138690718,
+      "id": "pilot_v14_matched_s_984217",
+      "regime": "matched_s",
+      "ri": 0.05,
+      "shear_exp": 0.20125250552193644,
+      "speed": 14,
+      "u_psd_0p05_to_0p5": 0.4012883677408968,
+      "ustar": 0.6641112784816684,
+      "veer_deg": 0.15301102839688158,
+      "wind_payload_sha256": "add6a82d93e639ca150230a9cf2f298d59bdaa66e6852d2d839d0f18ba46f5dc",
+      "wind_sha256": "4385278f859deac43bf3a96858babbc0fcc0ff2adfa583e57e028d391b5027a4"
+    },
+    {
+      "0": {
+        "absolute_3p_local_peak_hz": 0.44166666666666665,
+        "absolute_side_1p_complex": [
+          4.405621364930887e-05,
+          -3.644898755492903e-07
+        ],
+        "absolute_side_1p_m_s2_peak": 4.405772138891124e-05,
+        "absolute_side_1p_peak_hz": 0.15,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.14841016291711065,
+        "expected_3p_hz": 0.445230488751332,
+        "rpm_mean": 8.904609775026639,
+        "specific_side_1p_m_s2_peak": 5.373931363405816e-05
+      },
+      "80": {
+        "absolute_3p_local_peak_hz": 0.44166666666666665,
+        "absolute_side_1p_complex": [
+          -4.4765385536623496e-05,
+          -0.0031849720958332575
+        ],
+        "absolute_side_1p_m_s2_peak": 0.0031852866732805596,
+        "absolute_side_1p_peak_hz": 0.15,
+        "absolute_tower_band_local_peak_hz": 0.325,
+        "expected_1p_hz": 0.14841056309872203,
+        "expected_3p_hz": 0.4452316892961661,
+        "rpm_mean": 8.904633785923322,
+        "specific_side_1p_m_s2_peak": 0.003889656257640596
+      },
+      "hub_mean": 7.9984000050150845,
+      "hub_ti": 0.09485906644212722,
+      "id": "pilot_v8_natural_n_984217_repeat",
+      "regime": "natural_n",
+      "ri": 0.0,
+      "shear_exp": 0.14308911499620253,
+      "speed": 8,
+      "u_psd_0p05_to_0p5": 0.0677029459494638,
+      "ustar": null,
+      "veer_deg": 0.024236791118398937,
+      "wind_payload_sha256": "7afeba95d2dd3009619e0e9f9d7ee3ce7e620427df34d3c09751a69c4c579edb",
+      "wind_sha256": "6e4f9f477b2bb938d4eef71b3ed9de51e7ffc673cc2c4ab48aa37420899a78a1"
+    }
+  ],
+  "distinct_stability": true,
+  "generated_utc": "2026-12-10T05:33:25+00:00",
+  "matched_pass": true,
+  "mpu_example_chain_rms_m_s2_including_drift": 0.007679153170719879,
+  "mpu_target_white_rms_m_s2": 0.00784532,
+  "observable_steady": {
+    "8": {
+      "delta_over_omega_squared": 0.0035932698511806165,
+      "faulty": 0.0031674814802111003,
+      "healthy": 2.398880223847995e-09,
+      "paired_phasor_delta": 0.0031674810866915296,
+      "passed": true
+    },
+    "14": {
+      "delta_over_omega_squared": 0.008562760867453171,
+      "faulty": 0.0137481265128294,
+      "healthy": 5.3275815755358694e-08,
+      "paired_phasor_delta": 0.013748079032628672,
+      "passed": true
+    }
+  },
+  "pass": true,
+  "repeat_max_abs_diff": 0.0,
+  "repeat_wind_sha_match": true,
+  "ustar": {
+    "14:matched_n": 0.7615825449095616,
+    "14:matched_s": 0.6641112784816684,
+    "14:matched_u": 1.046172756011713,
+    "8:matched_n": 0.4612287708880907,
+    "8:matched_s": 0.4007219796479681,
+    "8:matched_u": 0.607892516623055
+  }
+}

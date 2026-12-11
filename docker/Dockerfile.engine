@@ -1,0 +1,10 @@
+FROM debian:bookworm-slim@sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc AS build
+RUN apt-get update && apt-get install -y --no-install-recommends gfortran g++ cmake ninja-build liblapack-dev libblas-dev
+COPY of.tar.gz /source.tar.gz
+RUN echo '33eb7a68c6578731d6a5e3146a9efa1f11bc1926807eefa22528a9965ee1a6ad  /source.tar.gz' | sha256sum -c - && mkdir /src && tar -xf /source.tar.gz -C /src --strip-components=1 && cmake -S /src -B /build -G Ninja -DCMAKE_BUILD_TYPE=Release -DVARIABLE_TRACKING=OFF -DBUILD_TESTING=OFF -DCMAKE_Fortran_FLAGS_RELEASE='-O2 -DNDEBUG' && cmake --build /build -j 8 --target openfast turbsim && gfortran -shared -fPIC -O2 -o /build/DISCON.so /src/share/discon/DISCON.F90 && mkdir /dist && find /build -type f \( -name openfast -o -name turbsim -o -name DISCON.so \) -exec cp {} /dist/ \; && cp /src/docs/source/user/turbsim/examples/TurbSim.inp /dist/ && dpkg-query -W > /dist/build-packages.tsv
+FROM debian:bookworm-slim@sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc
+RUN apt-get update && apt-get install -y --no-install-recommends libgfortran5 liblapack3 libblas3 python3 python3-numpy python3-scipy python3-matplotlib && rm -rf /var/lib/apt/lists/*
+COPY --from=build /dist/openfast /dist/turbsim /usr/local/bin/
+COPY --from=build /dist/DISCON.so /dist/TurbSim.inp /dist/build-packages.tsv /opt/engine/
+RUN dpkg-query -W > /opt/engine/runtime-packages.tsv && sha256sum /usr/local/bin/openfast /usr/local/bin/turbsim /opt/engine/DISCON.so > /opt/engine/binaries.sha256
+LABEL org.opencontainers.image.version="OpenFAST-4.2.1" org.opencontainers.image.revision="2daa99a0f9f573642816d6f52c07a2e3b77a85f1"

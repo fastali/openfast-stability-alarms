@@ -1,0 +1,9 @@
+**
+!src/
+!src/experiment.py
+!src/analysis_pipeline.py
+!model/
+!model/**
+!tests/
+!tests/test_experiment.py
+!tests/test_analysis_audit.py

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying data, please cite this release."
+type: software
+title: "Fixed Nacelle Vibration Alarms for Rotor Imbalance: An OpenFAST Study of Atmospheric Stability"
+authors:
+  - given-names: Ali Nuri
+    family-names: Şeker
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT

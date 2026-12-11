@@ -1,0 +1,70 @@
+{
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 845193,
+  "calibration_seeds": [
+    314159,
+    322078,
+    329997,
+    337916,
+    345835,
+    353754,
+    361673,
+    369592
+  ],
+  "main": {
+    "archived_analysis_sha256": "bd1db80fe66d4e9669ca1045a83da935367c149abcb1ec258f245f7854e36bd1",
+    "archived_sim_config_sha256": "7d3db98140eeb4145434f4b95bfa79e24380e2f774454ca576f542fe186a98b6",
+    "calibration_cases": 48,
+    "fields": 216,
+    "manifest_sha256": "ae1e3c9801b87049d00b8cd4f4bf330b877dd805c812b814eea279d63bc3f586",
+    "max_gravity_norm_error_m_s2": 4.902499384229486e-07,
+    "physical_sha_verified": 552,
+    "test_cases": 504,
+    "wind_sha_verified": 216
+  },
+  "pilot": {
+    "archived_analysis_sha256": null,
+    "archived_sim_config_sha256": "05f2efbd7fa9ff8200e6940af5772b60bec1feab5df3e327245c15319e0158f3",
+    "fields": 17,
+    "manifest_sha256": "ecf9782958d9c0a0342a3dbde6d5b8f151c3b59378d80bbaae389e06a7ecb89a",
+    "max_gravity_norm_error_m_s2": 4.823351709148938e-07,
+    "physical_sha_verified": 34,
+    "pilot_cases": 34,
+    "wind_sha_verified": 15
+  },
+  "pilot_seeds": [
+    984217
+  ],
+  "source_sha256": {
+    "analysis_pipeline.py": "bfb7633cbda8bb4ef6b359be591d27c15cd39ff441761bc809bef836d05d8872",
+    "audit_postprocess.py": "2ffaa1c557d9c87fdb399f4ea0c43f4f49c6c2fce8284297acfd231483a6057b",
+    "experiment.py": "7d3db98140eeb4145434f4b95bfa79e24380e2f774454ca576f542fe186a98b6"
+  },
+  "telemetry": {
+    "interpolation": "sample-and-hold",
+    "noise_sd_rpm": 0.05,
+    "rate_hz": 1,
+    "resolution_rpm": 0.1
+  },
+  "test_seeds": [
+    2718283,
+    2726202,
+    2734121,
+    2742040,
+    2749959,
+    2757878,
+    2765797,
+    2773716,
+    2781635,
+    2789554,
+    2797473,
+    2805392
+  ],
+  "versions": {
+    "matplotlib": "3.6.3",
+    "numpy": "1.24.2",
+    "python": "3.11.2",
+    "scipy": "1.10.1"
+  },
+  "window_s": 60
+}

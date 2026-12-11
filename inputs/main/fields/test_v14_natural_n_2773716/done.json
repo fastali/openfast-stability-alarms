@@ -1,0 +1,121 @@
+{
+  "cases": [
+    {
+      "eccentricity_kg_m": 0,
+      "end_s": 680.0,
+      "ended": "2026-12-10T09:49:45+00:00",
+      "gravity_vector_norm_max_err": 7.105427357601002e-15,
+      "id": "test_v14_natural_n_2773716",
+      "mass_kg": 0,
+      "masses": [
+        0,
+        20,
+        80
+      ],
+      "n_samples": 27201,
+      "openfast_wall_s": 299.4055423589889,
+      "physical_bytes": 1792166,
+      "physical_sha256": "58349fc1ee5ed2b4b7f73890b873dca08f3fec9d1fec221bda6ea3d92cb3bcc4",
+      "regime": "natural_n",
+      "ri": 0.0,
+      "rpm_max": 12.713685852753354,
+      "rpm_mean": 12.098827416790956,
+      "rpm_min": 11.414625723088212,
+      "seed": 2773716,
+      "speed": 14,
+      "split": "test",
+      "warnings": [
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 1, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 2, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 3, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 4, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 1, blade 3)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 2, blade 3)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 3, blade 3)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 4, blade 3)"
+      ],
+      "wind_achieved_mean": 13.838637216739274,
+      "wind_achieved_ti": 0.11484787694312831,
+      "wind_sha256": "4b8860a207bbdfe6a032876955c0392716c5aaee6f575b9888390b5e855d4823"
+    },
+    {
+      "eccentricity_kg_m": 1260,
+      "end_s": 680.0,
+      "ended": "2026-12-10T09:54:01+00:00",
+      "gravity_vector_norm_max_err": 7.105427357601002e-15,
+      "id": "test_v14_natural_n_2773716",
+      "mass_kg": 20,
+      "masses": [
+        0,
+        20,
+        80
+      ],
+      "n_samples": 27201,
+      "openfast_wall_s": 256.31061686199973,
+      "physical_bytes": 1792292,
+      "physical_sha256": "ef5abc58ac2cb4e6674d5871ef1882b635606c737d5b021cf53095f1f1860c04",
+      "regime": "natural_n",
+      "ri": 0.0,
+      "rpm_max": 12.716340879051954,
+      "rpm_mean": 12.098834237065033,
+      "rpm_min": 11.414411940000127,
+      "seed": 2773716,
+      "speed": 14,
+      "split": "test",
+      "warnings": [
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 1, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 2, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 3, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 4, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 1, blade 3)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 2, blade 3)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 3, blade 3)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 4, blade 3)"
+      ],
+      "wind_achieved_mean": 13.838637216739274,
+      "wind_achieved_ti": 0.11484787694312831,
+      "wind_sha256": "4b8860a207bbdfe6a032876955c0392716c5aaee6f575b9888390b5e855d4823"
+    },
+    {
+      "eccentricity_kg_m": 5040,
+      "end_s": 680.0,
+      "ended": "2026-12-10T09:57:34+00:00",
+      "gravity_vector_norm_max_err": 5.329070518200751e-15,
+      "id": "test_v14_natural_n_2773716",
+      "mass_kg": 80,
+      "masses": [
+        0,
+        20,
+        80
+      ],
+      "n_samples": 27201,
+      "openfast_wall_s": 213.5699600780208,
+      "physical_bytes": 1792065,
+      "physical_sha256": "56ccded90c2fab93a23f98725acb5b9ba418698e319753d518d3dfd0a3775ef4",
+      "regime": "natural_n",
+      "ri": 0.0,
+      "rpm_max": 12.724676517591892,
+      "rpm_mean": 12.098855191155314,
+      "rpm_min": 11.414039883029742,
+      "seed": 2773716,
+      "speed": 14,
+      "split": "test",
+      "warnings": [
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 1, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 2, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 3, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 4, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 1, blade 3)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 2, blade 3)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 3, blade 3)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 4, blade 3)"
+      ],
+      "wind_achieved_mean": 13.838637216739274,
+      "wind_achieved_ti": 0.11484787694312831,
+      "wind_sha256": "4b8860a207bbdfe6a032876955c0392716c5aaee6f575b9888390b5e855d4823"
+    }
+  ],
+  "field_wall_s": 815.9307796219946,
+  "id": "test_v14_natural_n_2773716",
+  "wind_wall_s": 46.61242430499988
+}

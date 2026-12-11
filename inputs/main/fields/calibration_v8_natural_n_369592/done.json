@@ -1,0 +1,43 @@
+{
+  "cases": [
+    {
+      "eccentricity_kg_m": 0,
+      "end_s": 680.0,
+      "ended": "2026-12-10T08:38:19+00:00",
+      "gravity_vector_norm_max_err": 5.329070518200751e-15,
+      "id": "calibration_v8_natural_n_369592",
+      "mass_kg": 0,
+      "masses": [
+        0
+      ],
+      "n_samples": 27201,
+      "openfast_wall_s": 340.84414400401874,
+      "physical_bytes": 1689729,
+      "physical_sha256": "d89c7ed9691a4e7e3b892fbee68ca41f259f30f2d361f1070e343f8181eecd7a",
+      "regime": "natural_n",
+      "ri": 0.0,
+      "rpm_max": 10.503951121666326,
+      "rpm_mean": 9.140584649527547,
+      "rpm_min": 8.359243080051206,
+      "seed": 369592,
+      "speed": 8,
+      "split": "calibration",
+      "warnings": [
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 1, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 2, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 3, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 4, blade 2)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 1, blade 3)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 2, blade 3)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 3, blade 3)",
+        " Warning: Turning off Unsteady Aerodynamics because polar has constant data. (node 4, blade 3)"
+      ],
+      "wind_achieved_mean": 8.124033080927846,
+      "wind_achieved_ti": 0.10408131421487017,
+      "wind_sha256": "bb30ffc7135d06b675d8a96220171b37cd023045dd96852676a05e944c379db6"
+    }
+  ],
+  "field_wall_s": 392.55618085499736,
+  "id": "calibration_v8_natural_n_369592",
+  "wind_wall_s": 51.6917689969996
+}
