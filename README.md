@@ -1,5 +1,7 @@
 # Fixed Nacelle Vibration Alarms for Rotor Imbalance
 
+[Browse the data](https://fastali.github.io/openfast-stability-alarms/) in the browser.
+
 This simulation study tests whether nacelle vibration alarms calibrated on healthy neutral inflow transfer to other atmospheric stability regimes. We used OpenFAST with the NREL 5 MW land-based turbine at 8 and 14 m/s, with 0, 20, and 80 kg added at one blade tip, and emulated a low-cost 10 Hz accelerometer. At 14 m/s in natural TurbSim inflow, the false-positive rate of the pooled RMS alarm rose from 10.0% in neutral inflow to 25.8% in stable inflow. Lateral 1P (the once-per-revolution component) completely separated the healthy and 80 kg scores in 12 of 14 speed–regime cells and nearly separated them in the other two. The pooled lateral 1P alarm still missed 96.7% of 20 kg windows in natural-neutral inflow at 8 m/s. These results describe the simulated cases and sensor emulation, not field detection performance.
 
 ## Repository contents
@@ -15,6 +17,12 @@ This simulation study tests whether nacelle vibration alarms calibrated on healt
 | [`scripts/`](scripts/) | Offline score replay and independent numerical verification. |
 | [`tests/`](tests/) | Simulation and signal-processing unit tests. |
 | [`data/`](data/) | License notice for study-generated data and results. |
+
+## Browser explorer
+
+Publish the site in `docs/` as-is with GitHub Pages (Settings → Pages → Deploy from a branch → `main` → `/docs`). To preview it locally, run `python -m http.server --directory docs 8000` and open `http://localhost:8000/`. No build or third-party runtime is needed; a loaded explorer works with its in-memory data without further requests. The window page requires a browser with `DecompressionStream` for the gzip file.
+
+If the frozen exports change, run `python scripts/build_site_data.py` to refresh the byte-for-byte copies in `docs/data/` and `docs/figures/`. Verify them with `python -m unittest discover -s tests -p test_site_data.py`; run browser-independent logic tests with `node --test tests/site_logic.test.mjs` (Node 22+).
 
 ## Replay the analysis from window scores
 

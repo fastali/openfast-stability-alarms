@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Four reference figures from the OpenFAST alarm-transfer study.">
+  <title>Figures | OpenFAST stability alarms</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">OpenFAST stability alarms</a>
+      <nav aria-label="Study pages">
+        <a href="index.html">Overview</a>
+        <a href="alarm-rates.html">Alarm rates</a>
+        <a href="window-scores.html">Window scores</a>
+        <a href="inflow.html">Inflow</a>
+        <a href="figures.html" aria-current="page">Figures</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <p class="eyebrow">04 / Reference plots</p>
+    <h1>Study figures</h1>
+    <p class="lede">Four figures from the frozen score replay. U, N and S denote unstable, neutral and stable inflow.</p>
+    <section id="transfer" aria-labelledby="transfer-heading">
+      <p class="eyebrow">Figure 1</p>
+      <h2 id="transfer-heading">Alarm transfer across stability regimes</h2>
+      <figure>
+        <img src="figures/v3_transfer.svg" alt="Alarm transfer across stability regimes.">
+        <figcaption>Healthy false positives and 80 kg misses for pooled RMS and lateral 1P. At 14 m/s in natural SMOOTH inflow, the healthy RMS false-positive rate is higher in stable than in neutral wind. <a href="figures/v3_transfer.svg" download>Download SVG</a>.</figcaption>
+      </figure>
+    </section>
+    <section id="roc" aria-labelledby="roc-heading">
+      <p class="eyebrow">Figure 2</p>
+      <h2 id="roc-heading">Discrimination at low false-positive rates</h2>
+      <figure>
+        <img src="figures/v3_roc.svg" alt="Discrimination at low false-positive rates." loading="lazy">
+        <figcaption>Descriptive ROC curves for 20 and 80 kg at both speeds. These curves show score discrimination, not the performance of a single frozen threshold. <a href="figures/v3_roc.svg" download>Download SVG</a>.</figcaption>
+      </figure>
+    </section>
+    <section id="seed" aria-labelledby="seed-heading">
+      <p class="eyebrow">Figure 3</p>
+      <h2 id="seed-heading">The stable-minus-neutral RMS change by seed</h2>
+      <figure>
+        <img class="small" src="figures/v3_seed.svg" alt="The stable-minus-neutral RMS change by seed." loading="lazy">
+        <figcaption>At 14 m/s in natural SMOOTH inflow, the twelve paired seed groups show how many extra healthy windows alarmed in stable rather than neutral wind. <a href="figures/v3_seed.svg" download>Download SVG</a>.</figcaption>
+      </figure>
+    </section>
+    <section id="inflow" aria-labelledby="inflow-heading">
+      <p class="eyebrow">Figure 4</p>
+      <h2 id="inflow-heading">Wind conditions across stability regimes</h2>
+      <figure>
+        <img src="figures/v3_inflow.svg" alt="Wind conditions across stability regimes." loading="lazy">
+        <figcaption>Seed-level points and group averages for hub turbulence intensity, shear exponent and hub wind-speed band variance, by speed and SMOOTH family. <a href="figures/v3_inflow.svg" download>Download SVG</a>.</figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer><div class="wrap">Ali Nuri Şeker · <a href="https://github.com/fastali/openfast-stability-alarms">Source repository</a> · <a href="https://github.com/fastali/openfast-stability-alarms/blob/main/data/LICENSE-DATA.md">Study data (CC BY 4.0)</a></div></footer>
+</body>
+</html>

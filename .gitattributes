@@ -1,0 +1,3 @@
+# Keep the Pages copies identical to the archived source bytes.
+/docs/data/* -text whitespace=cr-at-eol
+/docs/figures/v3_*.svg -text whitespace=-blank-at-eol

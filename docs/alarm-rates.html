@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare 8,304 archived rate estimates. Each row summarizes 120 held-out windows. Healthy rows show false alarms (FPR); 20 and 80 kg rows show missed alarms (FNR).">
+  <title>Alarm rates | OpenFAST stability alarms</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="module" src="assets/rates.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">OpenFAST stability alarms</a>
+      <nav aria-label="Study pages">
+        <a href="index.html">Overview</a>
+        <a href="alarm-rates.html" aria-current="page">Alarm rates</a>
+        <a href="window-scores.html">Window scores</a>
+        <a href="inflow.html">Inflow</a>
+        <a href="figures.html">Figures</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <p class="eyebrow">01 / Transfer</p>
+    <h1>Alarm rates</h1>
+    <p class="lede">Compare 8,304 archived rate estimates. Each row summarizes 120 held-out windows. Healthy rows show false alarms (FPR); 20 and 80 kg rows show missed alarms (FNR).</p>
+    <noscript><p>JavaScript is needed for filters and plots. You can still download the original files below.</p></noscript>
+    <p id="status" class="status" role="status"></p>
+    <button type="button" id="retry" hidden>Retry loading data</button>
+    <section id="explorer" aria-label="Alarm rates explorer" hidden>
+      <fieldset class="controls" aria-label="Filters" id="controls"></fieldset>
+      <div class="toolbar">
+        <p id="count" role="status"></p>
+        <button type="button" id="reset">Reset filters</button>
+        <button type="button" id="download">Download filtered CSV</button>
+      </div>
+      <div class="panel chart-panel">
+        <h2 id="plot-heading">Error rate by condition</h2>
+        <p class="note">Compare the point estimates below. If there are multiple result pages, the chart plots the current table page. The table distinguishes 95% seed-bootstrap intervals from one-sided boundary bounds.</p>
+        <div class="plot-scroll" id="plot" tabindex="0" role="region" aria-labelledby="plot-heading"></div>
+      </div>
+      <section aria-labelledby="table-heading">
+        <h2 id="table-heading">Rate estimates and uncertainty</h2>
+        <p class="note">Select a column heading to sort. An em dash means no value was reported. Consecutive alarm windows form one episode. Median delay is measured from the end of the 80-second warm-up, not from fault onset.</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-heading">
+          <table aria-labelledby="table-heading"><thead></thead><tbody></tbody></table>
+        </div>
+        <div class="toolbar" id="pagination" aria-label="Table pagination">
+          <button type="button" id="previous">Previous</button>
+          <p id="page-count" role="status"></p>
+          <button type="button" id="next">Next</button>
+        </div>
+      </section>
+    </section>
+    <section aria-labelledby="downloads-heading">
+      <h2 id="downloads-heading">Source downloads</h2>
+      <ul class="data-links">
+      <li><a href="data/alarm_rates.csv" download>All archived alarm rates (CSV)</a></li>
+      <li><a href="data/frozen_thresholds.json" download>Frozen thresholds (JSON)</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><div class="wrap">Ali Nuri Şeker · <a href="https://github.com/fastali/openfast-stability-alarms">Source repository</a> · <a href="https://github.com/fastali/openfast-stability-alarms/blob/main/data/LICENSE-DATA.md">Study data (CC BY 4.0)</a></div></footer>
+</body>
+</html>

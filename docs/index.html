@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore simulated nacelle vibration alarms for rotor imbalance across atmospheric stability regimes.">
+  <title>Overview | OpenFAST stability alarms</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">OpenFAST stability alarms</a>
+      <nav aria-label="Study pages">
+        <a href="index.html" aria-current="page">Overview</a>
+        <a href="alarm-rates.html">Alarm rates</a>
+        <a href="window-scores.html">Window scores</a>
+        <a href="inflow.html">Inflow</a>
+        <a href="figures.html">Figures</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow">OpenFAST simulation study</p>
+        <h1>Fixed nacelle vibration alarms for rotor imbalance</h1>
+        <p class="lede">Does an alarm calibrated in neutral wind still work in stable or unstable wind? This study tested the NREL 5 MW land-based turbine at 8 and 14 m/s, with 0, 20 or 80 kg added at one blade tip. It emulated a low-cost 10 Hz accelerometer.</p>
+        <p><a class="button primary" href="alarm-rates.html">Explore alarm rates</a> <a class="button" href="window-scores.html">Inspect window scores</a></p>
+        <p class="note">These are simulation results, not estimates of field detection performance.</p>
+      </div>
+      <aside class="findings" aria-labelledby="findings-heading">
+        <h2 id="findings-heading">What the study found</h2>
+        <ul>
+          <li>At 14 m/s in natural SMOOTH inflow, the pooled RMS false-positive rate rose from <strong>10.0%</strong> in neutral wind to <strong>25.8%</strong> in stable wind. <a href="alarm-rates.html">Compare regimes</a>.</li>
+          <li>Lateral 1P scores separated healthy and 80 kg windows perfectly in <strong>12 of 14</strong> speed–regime cells and nearly perfectly in the other two. <a href="figures.html#roc">See ROC figure</a>.</li>
+          <li>The pooled lateral 1P alarm still missed <strong>96.7%</strong> of 20 kg windows at 8 m/s in natural-neutral inflow. <a href="alarm-rates.html?detector=one_p_rpm1hz&amp;speed=8&amp;mass_kg=20&amp;regime=natural_n">See that cell</a>.</li>
+        </ul>
+      </aside>
+    </div>
+    <section aria-labelledby="glossary-heading">
+      <p class="eyebrow">Reading the data</p>
+      <h2 id="glossary-heading">Column glossary</h2>
+      <dl class="glossary">
+        <dt>Inflow family / regime</dt><dd>Natural SMOOTH and matched SMOOTH each have unstable, neutral and stable cases. The matched cases control turbulence intensity and shear. IEC transfer compares IEC neutral and natural SMOOTH neutral under the IEC-calibrated threshold.</dd>
+        <dt>Speed / tip mass</dt><dd>Nominal wind speed (8 or 14 m/s) and added blade-tip mass (0, 20 or 80 kg). Zero mass is healthy.</dd>
+        <dt>Seed / window</dt><dd>A seed identifies a simulated wind realization within a condition. Each test cell uses twelve seeds and ten 60-second windows per seed, after an 80-second warm-up. The fault is present from the start, not injected at an alarm time.</dd>
+        <dt>RMS / lateral 1P</dt><dd>RMS is root-mean-square acceleration; the combined RMS score averages the three axis RMS values. Lateral 1P measures side-to-side acceleration at one cycle per rotor revolution. Its phase can come from exact simulator azimuth, integrated simulator speed or emulated 1 Hz RPM.</dd>
+        <dt>Sensor chain / position</dt><dd>Sampling and noise treatment, and where acceleration is measured (nacelle, tower top, mid-tower or a two-position RMS score).</dd>
+        <dt>Threshold mode</dt><dd>Fixed uses one fit pooled across speeds, by-speed uses separate fits, and RPM-adjusted varies the threshold with mean rotor speed. Fits are frozen using separate healthy neutral calibration seeds. A score must exceed the threshold to trigger an alarm.</dd>
+        <dt>FPR / FNR</dt><dd>False-positive rate is the fraction of healthy windows with an alarm. False-negative rate is the fraction of faulty windows without an alarm. Lower is better for both.</dd>
+        <dt>Interval / bound</dt><dd>Reported 95% bootstrap intervals resample whole seeds, not individual windows. At 0% or 100%, one-sided exact bounds on the probability that a seed contains any contrary window also bound the mean window-error rate; they are not bootstrap intervals. A dash marks an unreported value, not zero.</dd>
+        <dt>Hub TI / shear</dt><dd>Turbulence intensity is the standard deviation of longitudinal wind speed divided by its mean. The shear exponent describes how mean wind speed changes with height.</dd>
+      </dl>
+    </section>
+    <section aria-labelledby="source-heading">
+      <h2 id="source-heading">Data, methods and citation</h2>
+      <p>Ali Nuri Şeker (2026). <cite>Fixed Nacelle Vibration Alarms for Rotor Imbalance: An OpenFAST Study of Atmospheric Stability</cite>, version 1.0.0.</p>
+      <ul class="data-links">
+        <li><a href="https://github.com/fastali/openfast-stability-alarms#replay-the-analysis-from-window-scores">Repository and replay instructions</a></li>
+        <li><a href="https://github.com/fastali/openfast-stability-alarms/blob/main/CITATION.cff">Citation metadata</a></li>
+        <li><a href="https://drive.google.com/file/d/11Ds3tMATMKLZhnaJ0g9LR4FR3epAC_gz/view?usp=sharing">Raw simulations (5.36 GB, Google Drive)</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><div class="wrap">Ali Nuri Şeker · <a href="https://github.com/fastali/openfast-stability-alarms">Source repository</a> · <a href="https://github.com/fastali/openfast-stability-alarms/blob/main/data/LICENSE-DATA.md">Study data (CC BY 4.0)</a></div></footer>
+</body>
+</html>

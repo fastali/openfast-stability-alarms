@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Inspect 82,800 archived window records, including calibration and test runs. The 5.73 MB compressed archive loads only on this page.">
+  <title>Window scores | OpenFAST stability alarms</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="module" src="assets/windows.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">OpenFAST stability alarms</a>
+      <nav aria-label="Study pages">
+        <a href="index.html">Overview</a>
+        <a href="alarm-rates.html">Alarm rates</a>
+        <a href="window-scores.html" aria-current="page">Window scores</a>
+        <a href="inflow.html">Inflow</a>
+        <a href="figures.html">Figures</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <p class="eyebrow">02 / Scores</p>
+    <h1>Window scores</h1>
+    <p class="lede">Inspect 82,800 archived window records, including calibration and test runs. The 5.73 MB compressed archive loads only on this page.</p>
+    <noscript><p>JavaScript is needed for filters and plots. You can still download the original files below.</p></noscript>
+    <p id="status" class="status" role="status"></p>
+    <button type="button" id="retry" hidden>Retry loading data</button>
+    <section id="explorer" aria-label="Window scores explorer" hidden>
+      <fieldset class="controls" aria-label="Filters" id="controls"></fieldset>
+      <div class="toolbar">
+        <p id="count" role="status"></p>
+        <button type="button" id="reset">Reset filters</button>
+        <button type="button" id="download">Download filtered CSV</button>
+      </div>
+      <div class="panel chart-panel" id="window-explorer">
+        <h2 id="plot-heading">Scores and frozen threshold</h2>
+        <p class="note" id="plot-note">Points are individual 60-second windows. The dashed line is the already-fitted threshold; it changes with mean RPM in RPM-adjusted mode.</p>
+        <div class="plot-scroll" id="plot" tabindex="0" role="region" aria-labelledby="plot-heading"></div>
+      </div>
+      <section aria-labelledby="table-heading">
+        <h2 id="table-heading">Individual windows</h2>
+        <p class="note">Select a column heading to sort. An em dash means no value was reported.</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="table-heading">
+          <table aria-labelledby="table-heading"><thead></thead><tbody></tbody></table>
+        </div>
+        <div class="toolbar" id="pagination" aria-label="Table pagination">
+          <button type="button" id="previous">Previous</button>
+          <p id="page-count" role="status"></p>
+          <button type="button" id="next">Next</button>
+        </div>
+      </section>
+    </section>
+    <section aria-labelledby="downloads-heading">
+      <h2 id="downloads-heading">Source downloads</h2>
+      <ul class="data-links">
+      <li><a href="data/window_scores.csv.gz" download>All archived window records (CSV.gz)</a></li>
+      <li><a href="data/frozen_thresholds.json" download>Frozen thresholds (JSON)</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><div class="wrap">Ali Nuri Şeker · <a href="https://github.com/fastali/openfast-stability-alarms">Source repository</a> · <a href="https://github.com/fastali/openfast-stability-alarms/blob/main/data/LICENSE-DATA.md">Study data (CC BY 4.0)</a></div></footer>
+</body>
+</html>
